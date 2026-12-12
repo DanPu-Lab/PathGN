@@ -38,6 +38,14 @@ dataset.json
 bundle.json
 !examples/labeled_variants.tsv
 !examples/unlabeled_variants.tsv
+!examples/new_variants.tsv
+!/weights/bundle.json
+!/weights/normalization.npz
+!/weights/global.pt
+!/weights/promoter.pt
+!/weights/enhancer.pt
+!/weights/utr.pt
+!/weights/ncrna.pt
 
 # Python environments and editors
 __pycache__/
