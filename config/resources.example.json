@@ -1,0 +1,11 @@
+{
+  "fasta": "../resources/GRCh38.primary_assembly.genome.fa",
+  "gtf": "../resources/gencode.v49.annotation.gtf.gz",
+  "pls": "../resources/SCREEN_v4_PLS.bed.gz",
+  "pels": "../resources/SCREEN_v4_pELS.bed.gz",
+  "dels": "../resources/SCREEN_v4_dELS.bed.gz",
+  "intervals": "../resources/intervals",
+  "gpn_model": "../resources/gpn_model",
+  "gpn_msa": "../resources/89.zarr.zip",
+  "ntv3_model": "../resources/ntv3_model"
+}

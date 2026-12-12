@@ -1,0 +1,24 @@
+{
+  "fit_split": "validation",
+  "mode": "full",
+  "slope_regularization": 0.01,
+  "intercept_regularization": 0.001,
+  "slope_bounds": [
+    0.05,
+    20
+  ],
+  "intercept_bounds": [
+    -20,
+    20
+  ],
+  "maxiter": 500,
+  "ftol": 1e-12,
+  "gtol": 1e-05,
+  "routing_weights": {
+    "promoter": 0.75,
+    "enhancer": 0.5,
+    "ncrna": 0.95,
+    "utr": 0.55
+  },
+  "target_fpr": 0.01
+}
