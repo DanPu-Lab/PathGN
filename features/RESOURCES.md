@@ -52,7 +52,7 @@ for name in ("config.json", "tokenizer_config.json"):
 PY
 ```
 
-## Return to the training environment
+## Return to PathGN
 
 ```bash
 deactivate
@@ -61,4 +61,4 @@ export GPN_PYTHON="$PWD/.venv-extract/bin/python"
 export NTV3_PYTHON="$GPN_PYTHON"
 ```
 
-Repeat the two exports in each new shell. Continue with the [training command](../README.md#train-and-evaluate).
+Repeat the two exports in each new shell. You can now [predict new variants](../README.md#predict-new-variants) or [train a model](../README.md#train-and-evaluate).
