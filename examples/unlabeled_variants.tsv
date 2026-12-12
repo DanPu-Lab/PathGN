@@ -1,0 +1,3 @@
+chrom	pos	ref	alt	genome_build	genome_ac	genome_an	genome_af	genome_filters	flags	consequence
+chr1	5110	A	T	GRCh38	2	1000	0.002	PASS	[]	intron_variant
+chr1	5140	A	C	GRCh38	1	1000	0.001	PASS	[]	intergenic_variant
