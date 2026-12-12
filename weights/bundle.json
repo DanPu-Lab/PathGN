@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "architecture": "pathgn_wukong_l1_v1",
+  "input": "both",
+  "system": "pathgn",
+  "models": {
+    "global": {
+      "file": "global.pt",
+      "dropout": 0.1
+    },
+    "promoter": {
+      "file": "promoter.pt",
+      "dropout": 0.2
+    },
+    "enhancer": {
+      "file": "enhancer.pt",
+      "dropout": 0.2
+    },
+    "utr": {
+      "file": "utr.pt",
+      "dropout": 0.0
+    },
+    "ncrna": {
+      "file": "ncrna.pt",
+      "dropout": 0.2
+    }
+  },
+  "normalization": "normalization.npz",
+  "calibration": {
+    "global": {
+      "slope": 0.8419803223272283,
+      "intercept": -0.7118581219044643
+    },
+    "regions": {
+      "promoter": {
+        "slope": 0.960408182808584,
+        "intercept": -0.23285680124966596
+      },
+      "enhancer": {
+        "slope": 0.6659964109549672,
+        "intercept": -0.9947853227319297
+      },
+      "utr": {
+        "slope": 0.8823877709806822,
+        "intercept": -1.328354586092655
+      },
+      "ncrna": {
+        "slope": 1.0217271603038354,
+        "intercept": -0.7890037879328742
+      }
+    },
+    "weights": {
+      "promoter": 0.75,
+      "enhancer": 0.5,
+      "utr": 0.55,
+      "ncrna": 0.95
+    }
+  },
+  "threshold": 0.49763950938361695
+}
